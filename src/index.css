@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-seablue-50: #f0f9ff;
+  --color-seablue-100: #e0f2fe;
+  --color-seablue-200: #bae6fd;
+  --color-seablue-300: #7dd3fc;
+  --color-seablue-400: #38bdf8;
+  --color-seablue-500: #0ea5e9;
+  --color-seablue-600: #0284c7;
+  --color-seablue-700: #0369a1;
+  --color-seablue-800: #075985;
+  --color-seablue-900: #0c4a6e;
+  --color-seablue-950: #082f49;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Nuru Njema Schools Management System",
+  "description": "Create a modern, responsive, secure School Management System for Nuru Njema Schools. Includes nursery, primary, and secondary levels with Day/Boarding support and full multi-portal experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
